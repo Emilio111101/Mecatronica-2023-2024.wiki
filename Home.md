@@ -4,9 +4,15 @@ Esta es la wiki de mi trabajo personal en el proyecto de mecatrónica. Para faci
 
 ## Elementos:
 * Lluvia de ideas  
-  hols
+  Al principio del proyecto, los tres teníamos una idea básica de lo que queríamos desarrollar y es por eso que dando ideas y descartándolas pudimos encontrar el proyecto que queríamos desarrollar basandonos en la preferencias de los tres integrantes.
 
-* Diseño y obtención de los materiales
-* Diseño eléctrico
-* Programación
-* Pruebas finales
+* Diseño y obtención de los materiales  
+
+
+* Diseño eléctrico  
+
+
+* Programación  
+
+
+* Pruebas finales  
