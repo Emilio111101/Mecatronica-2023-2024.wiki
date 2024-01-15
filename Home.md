@@ -4,7 +4,7 @@ Esta es la wiki de mi trabajo personal en el proyecto de mecatrónica. Para faci
 
 ## Elementos:
 * Lluvia de ideas
-> Hola
+  hols
 
 * Diseño y obtención de los materiales
 * Diseño eléctrico
