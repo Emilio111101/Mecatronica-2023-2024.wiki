@@ -4,15 +4,19 @@ Esta es la wiki de mi trabajo personal en el proyecto de mecatrónica. Para faci
 
 ## Elementos:
 * Lluvia de ideas  
-Al principio del proyecto, los tres teníamos una idea básica de lo que queríamos desarrollar y es por eso que dando ideas y descartándolas pudimos encontrar el proyecto que queríamos desarrollar basandonos en la preferencias de los tres integrantes.
+En la fase inicial del proyecto, nos sumergimos en una lluvia de ideas para explorar diversas posibilidades y encontrar la mejor opción para nuestro proyecto de mecatrónica. Cada miembro del equipo compartió sus pensamientos y preferencias, lo que nos permitió refinar y seleccionar una idea que nos entusiasmara a todos.
 
 * Diseño y obtención de los materiales  
-Una vez que decidimos lo que queríamos desarrollar los tres, 
+Con la idea principal en mente, nos embarcamos en la fase de diseño y planificación. Trabajamos en la creación de esquemas detallados para los circuitos eléctricos y las piezas mecánicas del robot. Además, nos dedicamos a la búsqueda y adquisición de los materiales necesarios para la construcción del prototipo.
 
 * Diseño eléctrico  
-
+En esta etapa, cada uno de nosotros se centró en el diseño eléctrico de diferentes componentes del proyecto. Se delinearon los circuitos, se seleccionaron los componentes electrónicos y se elaboró un plan para la integración eficiente de todos los elementos. La comunicación constante fue clave para garantizar la coherencia en todo el sistema.
 
 * Programación  
-
+Con el diseño eléctrico en su lugar, nos sumergimos en la programación del robot. Desarrollamos el código necesario para controlar los motores, sensores y la comunicación. La colaboración estrecha permitió resolver desafíos de compatibilidad entre hardware y software, asegurando un funcionamiento fluido del robot. Incluyendo así el funcionamiento de los 2 tipos de programación implementados.
 
 * Pruebas finales  
+Llegamos a la fase crucial de las pruebas finales, donde pusimos a prueba nuestro robot. Detectamos y corregimos posibles problemas, ajustamos parámetros y optimizamos el rendimiento general. Las pruebas rigurosas garantizaron que nuestro proyecto cumpliera con nuestros objetivos.
+
+## Conclusión:
+Durante el desarrollo de JugueTruckBot y a través de la colaboración y la dedicación de cada miembro del equipo, logramos desarrollar un robot funcional que refleja el resultado de nuestras habilidades y conocimientos combinados. Este registro sirve como testimonio de nuestro progreso y aprendizaje a lo largo de este emocionante proyecto. 
